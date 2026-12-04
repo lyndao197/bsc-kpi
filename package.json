@@ -1,0 +1,9 @@
+{
+  "name": "bsc-kpi-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prototype luồng To-Be hệ thống BSC-KPI Đại học Phenikaa",
+  "scripts": {
+    "start": "npx --yes serve -l 5287 ."
+  }
+}
